@@ -44,7 +44,10 @@ const app = express();
 
 // ✅ CORS FIX (IMPORTANT for deployment)
 app.use(cors({
-  origin: "http://localhost:5173", // later change to Vercel URL
+  origin: [
+    "http://localhost:5173",
+    "https://eventora-theta.vercel.app"
+  ],
   credentials: true
 }));
 
