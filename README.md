@@ -4,7 +4,7 @@
 <img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge">
 </a>
 
-<a href="YOUR_GITHUB_REPO">
+<a href="https://github.com/Harshal-max/eventora">
 <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge">
 </a>
 
