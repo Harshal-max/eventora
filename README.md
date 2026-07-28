@@ -1,3 +1,14 @@
+<p align="center">
+
+<a href="https://eventora-theta.vercel.app">
+<img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge">
+</a>
+
+<a href="YOUR_GITHUB_REPO">
+<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge">
+</a>
+
+</p>
 # Eventora - Full-Stack Event Booking Platform
 
 Eventora is a full-stack MERN application that allows users to seamlessly browse, register, and pay natively without any third party tools. It features an administrative dashboard for event organizers to create and manage free and paid events. All bookings can be managed manually by an admin to handle payments directly.
